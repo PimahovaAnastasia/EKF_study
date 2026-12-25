@@ -1,4 +1,4 @@
-#include "filter.h"
+#include "avgfilter.h"
 
 double avgfilter(double x){
     static double prev_avg = 0.0; //avg xk-1, xk-1 = ((x1+x2+...+xk-1)/k-1)

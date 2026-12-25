@@ -1,4 +1,4 @@
-set datafile separatot "," 
+set datafile separator ","
 set xlabel "t, s"
 set ylabel "U, V"
 set grid

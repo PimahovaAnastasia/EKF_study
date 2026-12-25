@@ -1,7 +1,7 @@
 #include <stdio.h> 
 #include <stdlib.h> 
 #include <time.h> 
-#include "filter.h"
+#include "avgfilter.h"
 #include "getvolt.h"
 
 int main(void) {
